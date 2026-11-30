@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23 03:51 UTC",
+ "updated": "2026-11-30 04:22 UTC",
  "gift": [
   {
    "name": "EXAONE-Forecast-Agent",
@@ -2267,7 +2267,7 @@
  "fev": [
   {
    "name": "ChakraTS",
-   "win_rate": 0.8992156862745098,
+   "win_rate": 0.8905660377358491,
    "skill_score": 0.5144842720173393,
    "median_inference_time_s": 89.6,
    "overlap": 0.0,
@@ -2275,8 +2275,17 @@
    "n_tasks": 100
   },
   {
+   "name": "D-wabi",
+   "win_rate": 0.8830188679245283,
+   "skill_score": 0.5158509768957621,
+   "median_inference_time_s": 123.93939756596228,
+   "overlap": 0.0,
+   "num_failures": 0,
+   "n_tasks": 100
+  },
+  {
    "name": "TimeRSI-1.5",
-   "win_rate": 0.8737254901960785,
+   "win_rate": 0.8632075471698113,
    "skill_score": 0.5182176308614147,
    "median_inference_time_s": 2325.6112250846963,
    "overlap": 0.0,
@@ -2285,7 +2294,7 @@
   },
   {
    "name": "timeh2o-v1",
-   "win_rate": 0.8411764705882353,
+   "win_rate": 0.8279245283018868,
    "skill_score": 0.508334377688299,
    "median_inference_time_s": 6.06364233000204,
    "overlap": 0.0,
@@ -2294,7 +2303,7 @@
   },
   {
    "name": "ci-proto",
-   "win_rate": 0.8325490196078431,
+   "win_rate": 0.820188679245283,
    "skill_score": 0.5150858602889365,
    "median_inference_time_s": 2.3995883213356137,
    "overlap": 0.0,
@@ -2303,7 +2312,7 @@
   },
   {
    "name": "Timestral-209M",
-   "win_rate": 0.8115686274509804,
+   "win_rate": 0.7977358490566038,
    "skill_score": 0.5039015605325474,
    "median_inference_time_s": 3.5914284720001888,
    "overlap": 0.0,
@@ -2312,7 +2321,7 @@
   },
   {
    "name": "Timestral-123M",
-   "win_rate": 0.8001960784313725,
+   "win_rate": 0.7867924528301887,
    "skill_score": 0.5017903788704385,
    "median_inference_time_s": 2.3208958680006617,
    "overlap": 0.0,
@@ -2321,7 +2330,7 @@
   },
   {
    "name": "PDM-Nano",
-   "win_rate": 0.7949019607843137,
+   "win_rate": 0.7811320754716982,
    "skill_score": 0.5032963944996864,
    "median_inference_time_s": 7.010042516994872,
    "overlap": 0.0,
@@ -2330,7 +2339,7 @@
   },
   {
    "name": "TimeRSI",
-   "win_rate": 0.7856862745098039,
+   "win_rate": 0.7730188679245283,
    "skill_score": 0.5124272770636116,
    "median_inference_time_s": 5774.958191876765,
    "overlap": 0.0,
@@ -2338,8 +2347,17 @@
    "n_tasks": 100
   },
   {
+   "name": "chakrats-os-10m",
+   "win_rate": 0.7509433962264151,
+   "skill_score": 0.4992135532855335,
+   "median_inference_time_s": 3.0649622769960843,
+   "overlap": 0.0,
+   "num_failures": 0,
+   "n_tasks": 100
+  },
+  {
    "name": "t0-gamma",
-   "win_rate": 0.7572549019607843,
+   "win_rate": 0.7424528301886792,
    "skill_score": 0.4941665182648539,
    "median_inference_time_s": 17.234141210094094,
    "overlap": 0.0,
@@ -2348,7 +2366,7 @@
   },
   {
    "name": "Simons-297M",
-   "win_rate": 0.7435294117647059,
+   "win_rate": 0.7267924528301887,
    "skill_score": 0.48414113831774774,
    "median_inference_time_s": 3.989142098056618,
    "overlap": 0.0,
@@ -2357,7 +2375,7 @@
   },
   {
    "name": "Simons-178M",
-   "win_rate": 0.7233333333333334,
+   "win_rate": 0.7066037735849057,
    "skill_score": 0.4857414889913938,
    "median_inference_time_s": 3.5228374950238504,
    "overlap": 0.0,
@@ -2366,7 +2384,7 @@
   },
   {
    "name": "PDM-Pico",
-   "win_rate": 0.7137254901960784,
+   "win_rate": 0.6975471698113207,
    "skill_score": 0.49090528179776816,
    "median_inference_time_s": 5.112440468001296,
    "overlap": 0.0,
@@ -2375,7 +2393,7 @@
   },
   {
    "name": "Timestral-28M",
-   "win_rate": 0.7025490196078431,
+   "win_rate": 0.6858490566037736,
    "skill_score": 0.4842042755711876,
    "median_inference_time_s": 0.7368236140009685,
    "overlap": 0.0,
@@ -2384,7 +2402,7 @@
   },
   {
    "name": "timesfm-3",
-   "win_rate": 0.6968627450980392,
+   "win_rate": 0.6818867924528302,
    "skill_score": 0.4899382452662644,
    "median_inference_time_s": 20.525818786999935,
    "overlap": 0.0,
@@ -2393,7 +2411,7 @@
   },
   {
    "name": "Simons-60M",
-   "win_rate": 0.6668627450980392,
+   "win_rate": 0.65,
    "skill_score": 0.4759442806883235,
    "median_inference_time_s": 2.274348268052563,
    "overlap": 0.0,
@@ -2402,7 +2420,7 @@
   },
   {
    "name": "Simons-25M",
-   "win_rate": 0.6515686274509804,
+   "win_rate": 0.6347169811320754,
    "skill_score": 0.4773832276871782,
    "median_inference_time_s": 2.700367482902948,
    "overlap": 0.0,
@@ -2411,7 +2429,7 @@
   },
   {
    "name": "PDM-Femto",
-   "win_rate": 0.6441176470588236,
+   "win_rate": 0.6271698113207547,
    "skill_score": 0.47900014762517085,
    "median_inference_time_s": 3.3856263480120106,
    "overlap": 0.0,
@@ -2420,7 +2438,7 @@
   },
   {
    "name": "Lingjiang2.0",
-   "win_rate": 0.6366666666666667,
+   "win_rate": 0.6194339622641509,
    "skill_score": 0.4702000986360736,
    "median_inference_time_s": 58.486786167370155,
    "overlap": 0.0,
@@ -2429,7 +2447,7 @@
   },
   {
    "name": "iAmTime",
-   "win_rate": 0.6301960784313726,
+   "win_rate": 0.6167924528301887,
    "skill_score": 0.4677578478463108,
    "median_inference_time_s": 1.816541335079819,
    "overlap": 0.0,
@@ -2438,7 +2456,7 @@
   },
   {
    "name": "Chronos-2",
-   "win_rate": 0.6015686274509804,
+   "win_rate": 0.5843396226415094,
    "skill_score": 0.4728056092394619,
    "median_inference_time_s": 2.676740106,
    "overlap": 0.0,
@@ -2447,7 +2465,7 @@
   },
   {
    "name": "timeh2o-v1-tiny",
-   "win_rate": 0.591764705882353,
+   "win_rate": 0.5739622641509434,
    "skill_score": 0.4549240731606251,
    "median_inference_time_s": 0.6591634769938537,
    "overlap": 0.0,
@@ -2456,7 +2474,7 @@
   },
   {
    "name": "Toto-2.0-2.5B",
-   "win_rate": 0.5845098039215686,
+   "win_rate": 0.5709433962264151,
    "skill_score": 0.44420790338434357,
    "median_inference_time_s": 24.589902265,
    "overlap": 0.0,
@@ -2465,7 +2483,7 @@
   },
   {
    "name": "Timestral-5M",
-   "win_rate": 0.5841176470588235,
+   "win_rate": 0.5662264150943396,
    "skill_score": 0.4619393948396927,
    "median_inference_time_s": 0.3176055480726063,
    "overlap": 0.0,
@@ -2474,7 +2492,7 @@
   },
   {
    "name": "Toto-2.0-1B",
-   "win_rate": 0.5770588235294117,
+   "win_rate": 0.5635849056603773,
    "skill_score": 0.4443401764205588,
    "median_inference_time_s": 11.90202226,
    "overlap": 0.0,
@@ -2483,7 +2501,7 @@
   },
   {
    "name": "t0-beta",
-   "win_rate": 0.5709803921568627,
+   "win_rate": 0.5549056603773584,
    "skill_score": 0.466526813047235,
    "median_inference_time_s": 7.983821294124937,
    "overlap": 0.0,
@@ -2492,7 +2510,7 @@
   },
   {
    "name": "Toto-2.0-313m",
-   "win_rate": 0.5647058823529412,
+   "win_rate": 0.5511320754716981,
    "skill_score": 0.44225902584896404,
    "median_inference_time_s": 4.505332983,
    "overlap": 0.0,
@@ -2501,7 +2519,7 @@
   },
   {
    "name": "TiRex-2",
-   "win_rate": 0.5590196078431372,
+   "win_rate": 0.5416981132075471,
    "skill_score": 0.45499020877374863,
    "median_inference_time_s": 1.3686329466290772,
    "overlap": 0.0,
@@ -2510,7 +2528,7 @@
   },
   {
    "name": "TimesFM-2.5",
-   "win_rate": 0.5109803921568628,
+   "win_rate": 0.4962264150943396,
    "skill_score": 0.4667738322050371,
    "median_inference_time_s": 17.461305998,
    "overlap": 0.1,
@@ -2519,7 +2537,7 @@
   },
   {
    "name": "Toto-2.0-22m",
-   "win_rate": 0.48784313725490197,
+   "win_rate": 0.47377358490566035,
    "skill_score": 0.4290697373064378,
    "median_inference_time_s": 1.237203972,
    "overlap": 0.0,
@@ -2528,7 +2546,7 @@
   },
   {
    "name": "TiRex",
-   "win_rate": 0.486078431372549,
+   "win_rate": 0.470188679245283,
    "skill_score": 0.4268210999064548,
    "median_inference_time_s": 1.503177849,
    "overlap": 0.01,
@@ -2537,7 +2555,7 @@
   },
   {
    "name": "TabPFN-TS-3",
-   "win_rate": 0.4384313725490196,
+   "win_rate": 0.42509433962264154,
    "skill_score": 0.43149929774684925,
    "median_inference_time_s": 1934.898520962015,
    "overlap": 0.0,
@@ -2546,7 +2564,7 @@
   },
   {
    "name": "FlowState",
-   "win_rate": 0.4280392156862745,
+   "win_rate": 0.41452830188679246,
    "skill_score": 0.4163193008697803,
    "median_inference_time_s": 6.268769268,
    "overlap": 0.08,
@@ -2555,7 +2573,7 @@
   },
   {
    "name": "TS-ICL",
-   "win_rate": 0.41705882352941176,
+   "win_rate": 0.40358490566037736,
    "skill_score": 0.4311476046883437,
    "median_inference_time_s": 5.729351058602333,
    "overlap": 0.0,
@@ -2564,7 +2582,7 @@
   },
   {
    "name": "Toto-1.0",
-   "win_rate": 0.416078431372549,
+   "win_rate": 0.40226415094339624,
    "skill_score": 0.4110543266504033,
    "median_inference_time_s": 93.240779997,
    "overlap": 0.08,
@@ -2573,7 +2591,7 @@
   },
   {
    "name": "citras-fm",
-   "win_rate": 0.4,
+   "win_rate": 0.3867924528301887,
    "skill_score": 0.411775589747051,
    "median_inference_time_s": 3.987294635968283,
    "overlap": 0.0,
@@ -2582,7 +2600,7 @@
   },
   {
    "name": "TabPFN-TS",
-   "win_rate": 0.3940196078431373,
+   "win_rate": 0.38254716981132075,
    "skill_score": 0.41486557888119135,
    "median_inference_time_s": 725.50527064,
    "overlap": 0.0,
@@ -2591,7 +2609,7 @@
   },
   {
    "name": "Toto-2.0-4m",
-   "win_rate": 0.3847058823529412,
+   "win_rate": 0.3718867924528302,
    "skill_score": 0.40711208003360944,
    "median_inference_time_s": 0.866240428,
    "overlap": 0.0,
@@ -2600,7 +2618,7 @@
   },
   {
    "name": "Moirai-2.0",
-   "win_rate": 0.35764705882352943,
+   "win_rate": 0.3450943396226415,
    "skill_score": 0.40246731693930826,
    "median_inference_time_s": 2.46008681,
    "overlap": 0.28,
@@ -2609,7 +2627,7 @@
   },
   {
    "name": "Chronos-Bolt",
-   "win_rate": 0.3352941176470588,
+   "win_rate": 0.32396226415094337,
    "skill_score": 0.3889296155238765,
    "median_inference_time_s": 1.022911708,
    "overlap": 0.0,
@@ -2618,7 +2636,7 @@
   },
   {
    "name": "TFT",
-   "win_rate": 0.2570588235294118,
+   "win_rate": 0.24849056603773584,
    "skill_score": 0.32179160778195315,
    "median_inference_time_s": 3.261748801,
    "overlap": 0.0,
@@ -2627,7 +2645,7 @@
   },
   {
    "name": "Stat. Ensemble",
-   "win_rate": 0.22627450980392158,
+   "win_rate": 0.2188679245283019,
    "skill_score": 0.2065501241734049,
    "median_inference_time_s": 744.825421281,
    "overlap": 0.0,
@@ -2636,7 +2654,7 @@
   },
   {
    "name": "Sundial-Base",
-   "win_rate": 0.22588235294117648,
+   "win_rate": 0.21849056603773584,
    "skill_score": 0.3387456456777861,
    "median_inference_time_s": 36.891696752,
    "overlap": 0.01,
@@ -2645,7 +2663,7 @@
   },
   {
    "name": "PatchTST",
-   "win_rate": 0.21470588235294116,
+   "win_rate": 0.20754716981132076,
    "skill_score": 0.3008894584013384,
    "median_inference_time_s": 4.289309256,
    "overlap": 0.0,
@@ -2654,7 +2672,7 @@
   },
   {
    "name": "DeepAR",
-   "win_rate": 0.2114705882352941,
+   "win_rate": 0.20443396226415095,
    "skill_score": 0.29083502888132695,
    "median_inference_time_s": 5.414139512,
    "overlap": 0.0,
@@ -2663,7 +2681,7 @@
   },
   {
    "name": "AutoARIMA",
-   "win_rate": 0.1892156862745098,
+   "win_rate": 0.18283018867924528,
    "skill_score": 0.21304134592954238,
    "median_inference_time_s": 202.48795235,
    "overlap": 0.0,
@@ -2672,7 +2690,7 @@
   },
   {
    "name": "AutoETS",
-   "win_rate": 0.16754901960784313,
+   "win_rate": 0.16235849056603774,
    "skill_score": -0.2681852698010143,
    "median_inference_time_s": 16.845804611,
    "overlap": 0.0,
@@ -2681,7 +2699,7 @@
   },
   {
    "name": "CatBoost",
-   "win_rate": 0.15450980392156863,
+   "win_rate": 0.1490566037735849,
    "skill_score": 0.22997503309584744,
    "median_inference_time_s": 1.603855142,
    "overlap": 0.0,
@@ -2690,7 +2708,7 @@
   },
   {
    "name": "LightGBM",
-   "win_rate": 0.14274509803921567,
+   "win_rate": 0.13754716981132076,
    "skill_score": 0.2097912784353272,
    "median_inference_time_s": 1.250898444,
    "overlap": 0.0,
@@ -2699,7 +2717,7 @@
   },
   {
    "name": "AutoTheta",
-   "win_rate": 0.12588235294117647,
+   "win_rate": 0.12150943396226416,
    "skill_score": 0.054573803462045434,
    "median_inference_time_s": 9.476563025,
    "overlap": 0.0,
@@ -2708,7 +2726,7 @@
   },
   {
    "name": "Seasonal Naive",
-   "win_rate": 0.08333333333333333,
+   "win_rate": 0.08018867924528301,
    "skill_score": 0.0,
    "median_inference_time_s": 2.24268109,
    "overlap": 0.0,
@@ -2717,7 +2735,7 @@
   },
   {
    "name": "Naive",
-   "win_rate": 0.054411764705882354,
+   "win_rate": 0.05235849056603774,
    "skill_score": -0.4539898892506442,
    "median_inference_time_s": 2.203211943,
    "overlap": 0.0,
@@ -2726,7 +2744,7 @@
   },
   {
    "name": "Drift",
-   "win_rate": 0.05137254901960785,
+   "win_rate": 0.04981132075471698,
    "skill_score": -0.4577585382275593,
    "median_inference_time_s": 2.429907902,
    "overlap": 0.0,
@@ -2985,7 +3003,9 @@
    "Lingjiang2.0": "2026-11-16",
    "iAmTime": "2026-11-16",
    "timeh2o-v1-tiny": "2026-11-16",
-   "Timestral-5M": "2026-11-16"
+   "Timestral-5M": "2026-11-16",
+   "D-wabi": "2026-11-30",
+   "chakrats-os-10m": "2026-11-30"
   }
  }
 }

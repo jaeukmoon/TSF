@@ -4146,5 +4146,23 @@
   },
   "generated_at": "2026-11-23",
   "generated_by": "deterministic-template"
+ },
+ "dwabi": {
+  "name": "D-wabi",
+  "sources": {
+   "fev": "D-wabi"
+  },
+  "first_seen": "2026-11-30",
+  "status": "pending",
+  "card": null
+ },
+ "chakratsos10m": {
+  "name": "chakrats-os-10m",
+  "sources": {
+   "fev": "chakrats-os-10m"
+  },
+  "first_seen": "2026-11-30",
+  "status": "pending",
+  "card": null
  }
 }
