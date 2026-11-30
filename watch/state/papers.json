@@ -1,6 +1,1216 @@
 {
  "papers": [
   {
+   "id": "2611.29859",
+   "version": "v1",
+   "title": "Semantic repeatability and reproducibility of GPT-5 and Gemini 3 Flash on H5N1 One Health questions",
+   "abstract": "Highly pathogenic avian influenza A(H5N1) has re-emerged as a One Health concern since 2024, and the public is increasingly consulting large-language-model (LLM) chatbots for health information during outbreaks. Before a chatbot's accuracy can be meaningfully assessed, its consistency must first be understood, so that any single response can be trusted as a fair representative of the model's behavior. We characterized the semantic repeatability and reproducibility of GPT-5 (OpenAI) and Gemini 3 Flash (Google) on 15 H5N1 One Health questions sourced from social media discourse by adopting and extending a centroid-based evaluation framework. Each question was submitted 30 times and reformulated using five Chain-of-Thought (CoT) variants with 30 runs each, yielding 5,400 responses. Pairwise cosine similarity was computed on MPNet embeddings, with sensitivity analyses across three additional transformers. Statistical inference combined standard nonparametric tests (paired Wilcoxon and Friedman with Holm--Bonferroni correction) with inter-embedding agreement statistics (ICC(2,k) and Cronbach's $α$) introduced here as a methodological addition. Both models produced high mean consistency (0.93--0.97, rescaled to {[}0, 1{]}). GPT-5 showed reproducibility significantly higher than repeatability (W = 3.0, p = 0.0003), whereas for Gemini 3 Flash the two metrics were statistically indistinguishable (W = 42.0, p = 0.33). Differential Diagnosis ranked among the top two CoT framings for consistency in both models. The tested chatbots behave as semantically stable sources on H5N1 One Health questions, and the developed consistency evaluation framework is portable to other domains.",
+   "authors": [
+    "Luizza Dalla Pria",
+    "Amelia l. Nelson",
+    "Renata Ivanek"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.29859",
+   "pdf": "https://arxiv.org/pdf/2611.29859",
+   "published": "2026-11-23T00:38:04Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "epi",
+   "matched": [
+    "influenza"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": true,
+   "bigtech_orgs": [
+    "Meta FAIR"
+   ],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.33237",
+   "version": "v1",
+   "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
+   "abstract": "Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.",
+   "authors": [
+    "Shubhajyoti Das",
+    "Pritam Bikram",
+    "Arindam Biswas",
+    "Samrat Paul",
+    "Parimal Sinha",
+    "Bhargab B. Bhattacharya"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.33237",
+   "pdf": "https://arxiv.org/pdf/2611.33237",
+   "published": "2026-11-24T12:55:18Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "epi",
+   "matched": [
+    "disease forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.36174",
+   "version": "v1",
+   "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+   "abstract": "Forecasting systems increasingly let LLMs write programs and revise them from validation feedback, a loop of recursive self-improvement (RSI). We introduce TS-RSI, a pre-registered testbed on long-term time series forecasting that pairs every loop with a trivial competitor encoding the same structure by hand. TS-RSI-Code uses one LLM-written program per dataset as a feature generator for a ridge correction to a closed-form CycleNet-style learner, with gap-matched fitting and a per-horizon fallback against drift. Relative to the CycleNet cycle, it lowers error by 14-27% on the held-out PEMS datasets and costs at most 1% on the other held-out datasets. The PEMS gain is a weekly cycle: choosing a daily or weekly cycle on validation does at least as well without an LLM, and iterating on the program improves the median by at most 0.8% while validation overstates its gains. TS-RSI-Struct instead lets the LLM search the cycle length from validation feedback. Starting from a one-day prior on every dataset, it reaches the weekly cycle within three evaluations, beats random search by 4-7% with three LLMs and ties the trivial competitor, for 0.24 CNY. When the prior is wrong on two structural choices, the loop falls behind random search.",
+   "authors": [
+    "Xinhua Miao",
+    "Bowei Yang",
+    "Zhengong Cai"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.36174",
+   "pdf": "https://arxiv.org/pdf/2611.36174",
+   "published": "2026-11-26T14:38:21Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "forecast",
+    "llm",
+    "revise",
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.31780",
+   "version": "v1",
+   "title": "VISOR: A Vision-Language Selector for Multimodal Time-Series Forecasting",
+   "abstract": "Recent time-series foundation models (TSFMs) forecast a distribution over futures, and multimodal time-series (TS) forecasting further exploits other modalities to improve forecasting accuracy. However, existing works have two limitations: 1) TSFMs reduce the predictive distribution to its median or mean, flattening diverse futures into a calm line, and 2) multimodal TS forecasting models incorporate text into the forecaster through TS-language alignment, which is substantially weaker than vision-language alignment. To address these limitations, we propose the VIsion-language SelectOR (VISOR), a multimodal TS forecasting framework that selects one plausible future instead of averaging across candidates, leveraging the alignment capabilities of vision-language models (VLMs) to select the most suitable candidate based on textual information. VISOR consists of two components: 1) a text-free stochastic predictor that samples diverse candidate futures, and 2) a VLM selector that reads the candidates as a single chart image and selects one based on the text. To avoid overly calm forecasting paths, we train the selector with a shape-aware target that evaluates each candidate based on both point-wise error and path shape. Across three benchmarks covering ten datasets, VISOR achieves the best average ranking in both point and volatility errors compared with TSFMs and multimodal TS forecasting models. Code: https://github.com/seunghan96/VISOR.",
+   "authors": [
+    "Seunghan Lee",
+    "Jun Seo",
+    "Junhyeok Kang",
+    "Jaehoon Lee",
+    "Sangjun Han",
+    "Sungdong Yoo",
+    "Minjae Kim",
+    "Tae Yoon Lim",
+    "Dongwan Kang",
+    "Hwanil Choi",
+    "Soonyoung Lee",
+    "Wonbin Ahn"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.31780",
+   "pdf": "https://arxiv.org/pdf/2611.31780",
+   "published": "2026-11-24T01:31:41Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "forecast",
+    "forecaster",
+    "foundation model",
+    "language model",
+    "time-series",
+    "tsfm"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.30141",
+   "version": "v1",
+   "title": "Reading the Tea Leaves, Again: Can Large Language Models Predict Language Model Training Runs?",
+   "abstract": "LLM agents now propose research ideas and run the experiments that test them, but they train every run to its end, whereas a researcher reads a run's configuration and the beginning of its curve and stops the runs that show no promise. Reading a run this way takes more than describing or implementing a training method: it takes knowing what a design choice does to a run. We build Tea Leaves to measure this knowledge on 682 real training runs across pretraining, fine-tuning, and reinforcement learning (RL): a forecaster sees the first 20% of a run with its configuration, description, and code, and predicts the rest. Across 11 LLMs and a range of forecasting baselines, the strongest LLMs match or exceed the best curve fitter on smooth loss curves (skill 0.66 against 0.62) and lead on noisy RL reward curves (0.43 against 0.13). What bounds every forecaster is what the log carries: on sparsely logged community runs all methods lose most of their skill, and none reliably flags a failing run in advance. Beyond the curve, information helps and effort does not: related runs in the prompt cut the error on loss curves by 39%, and knowledge of training dynamics lets the strongest LLMs order all 36 pairs of runs that differ by a described code change, which the early curves do not separate, whereas tools add little. This knowledge can be learned from logged runs: a small open model trained on public runs matches the best LLM on loss curves. Applied to the progress curves of research agents, the same reading ranks tasks by their remaining headroom, although for a single agent run it does not improve on the last value. We release the benchmark, the trained readers, and their training data to test and train LLMs' understanding of training and to help research agents decide which runs deserve their compute.",
+   "authors": [
+    "Xinran Zhao",
+    "Xiang Li",
+    "Tong Chen",
+    "Jinchuan Tian",
+    "Zichun Yu",
+    "Tongshuang Wu"
+   ],
+   "comment": "63 pages, 9 figures, 40 tables; supplementary material (11 pages) as an ancillary file. Code and data: https://github.com/colinzhaoust/read-tea-leaves",
+   "url": "https://arxiv.org/abs/2611.30141",
+   "pdf": "https://arxiv.org/pdf/2611.30141",
+   "published": "2026-11-23T06:47:39Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "forecast",
+    "forecaster",
+    "llm"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29721",
+   "version": "v1",
+   "title": "LAF-ECG: Multi-Resolution Lead-Aware Fusion of Time-Series and Language Foundation Models for ECG Classification",
+   "abstract": "Automated electrocardiogram (ECG) interpretation has advanced substantially with deep learning, yet many methods remain task-specific and label-dependent. Large language models (LLMs) and time-series foundation models (TSFMs) offer complementary pretrained representations, but integrating them is challenging because of mismatched feature spaces and the lead- and scale-dependent structure of ECG signals. We propose LAF-ECG (Lead-Aware Foundation Fusion for ECG), a dual-foundation framework that extends MedTsLLM with a lead-aware interface to a frozen TSFM backbone while retaining its reprogramming pathway. The proposed framework captures multi-resolution temporal context, fuses temporal and language-aligned ECG representations through adaptive residual integration, and employs branch-specific supervision with cross-branch alignment. LAF-ECG achieves 71.10% accuracy and 62.43% macro-F1 on PTB-XL, and 89.73% accuracy and 65.94% macro-F1 on Chapman-Shaoxing, outperforming MedTsLLM on both datasets. These results highlight the value of preserving lead-specific temporal structure when combining temporal and language foundation representations for ECG classification. The code is publicly available at https://github.com/kkianamm/LAF-ECG.",
+   "authors": [
+    "Kiana Taktehrani",
+    "Maryam Hosseini",
+    "Amir Keynia",
+    "Aram Montazami",
+    "Arash Mohammadi"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.29721",
+   "pdf": "https://arxiv.org/pdf/2611.29721",
+   "published": "2026-11-22T19:41:46Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "foundation model",
+    "llm",
+    "time-series",
+    "tsfm"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29716",
+   "version": "v1",
+   "title": "Fin-RSI: A Unified Library of Financial Skills, Checks, and Self-Improvement for LLM Agents",
+   "abstract": "As large language models (LLMs) become more capable, financial agents need tools they can readily discover and use. Yet financial software is fragmented across libraries with different interfaces and conventions, making it difficult to build reliable agent workflows. We present Fin-RSI, a unified Python library of financial skills, checks, and self-improvement designed for LLM agents. It brings together tools for market analysis, forecasting, portfolio construction, and trading research through shared interfaces across models and agent frameworks. Agents can find suitable tools from natural-language requests, reuse tested implementations, and improve generated programs through checking and feedback. Developers can extend the library with new tools without rebuilding integrations for each model. Across 20 open-weight models on six trading-position tasks, tool discovery increased the proportion of episodes producing valid programs from 9.7% to 29.2%; for models with at least 14 billion parameters, it rose from 23.6% to 64.6%. We release the library and benchmark as a shared resource for the community and plan to expand its tools and task coverage as financial agents evolve.",
+   "authors": [
+    "Wanghao Ye",
+    "Shwai He",
+    "Sihan Chen",
+    "Yiting Wang",
+    "Bowei Tian",
+    "Guoheng Sun",
+    "Ziyi Wang",
+    "Ziyao Wang",
+    "Yexiao He",
+    "Zheyu Shen",
+    "Meng Liu",
+    "Yuning Zhang",
+    "Meng Feng",
+    "Yifei Dong",
+    "Yanhong Qian",
+    "Yang Wang",
+    "Siyuan Peng",
+    "Yilong Dai",
+    "Zhenle Duan",
+    "Joshua Liu",
+    "Lang Xiong",
+    "Aarosh Das",
+    "Zhaoyi Liu",
+    "Daeun Jung",
+    "Aditya Sarkar",
+    "Parastoo Pilevar",
+    "Xiaochuan Gong",
+    "Yancheng Zhu",
+    "Yingying Fan",
+    "Qiong Wang",
+    "Ang Li"
+   ],
+   "comment": "9 pages, 5 figures, 3 tables",
+   "url": "https://arxiv.org/abs/2611.29716",
+   "pdf": "https://arxiv.org/pdf/2611.29716",
+   "published": "2026-11-22T19:28:28Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "forecast",
+    "llm",
+    "workflow"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29566",
+   "version": "v1",
+   "title": "Think Before You Forecast: Scaling Test-Time Compute for Time Series Forecasting",
+   "abstract": "Test-time compute has become an important paradigm in computer vision and language modeling, where additional computation at inference time enables models to explore multiple candidate solutions and select or refine the most reliable one. However, time series forecasting models typically produce predictions through a single forward pass, leaving them vulnerable to distribution shifts and non-stationarity that frequently arise in real-world temporal data. We propose Time Test Compute for Time Series (TTC4TS), an architecture-agnostic framework that improves the predictive performance of frozen forecasting models at inference time. Given a pretrained backbone, the generator produces multiple candidate forecast trajectories using augmentation, retrieval, adapter. The synthesizer then selects or combines these candidates using aggregation, classification, or candidate-scoring and ranking methods to produce the final forecast. By increasing the number of candidates, TTC4TS scales test-time compute without retraining the forecasting backbone. Beyond improving point-forecast accuracy, TTC4TS can exploit candidate forecasts for uncertainty quantification, which supports improved interval forecasts. We also theoretically analyze when additional test-time computation improves forecasting. Experiments across diverse datasets and backbones demonstrate consistent gains in accuracy and calibration. Code is provided in https://github.com/Anoise/TTC4TS.",
+   "authors": [
+    "Daojun Liang",
+    "Xiao Hong",
+    "Pei Zhang",
+    "Yinglong Wang",
+    "Shuo Li",
+    "Jing Chen",
+    "Ying Guo",
+    "Hu Zhang"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.29566",
+   "pdf": "https://arxiv.org/pdf/2611.29566",
+   "published": "2026-11-22T15:44:05Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "forecast",
+    "language model",
+    "refine",
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29368",
+   "version": "v1",
+   "title": "SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence",
+   "abstract": "Clinical trials are costly and often take years to complete, making early outcome prediction valuable for trial planning. Large language models (LLMs) are increasingly used to forecast clinical-trial outcomes, yet their predictions remain unreliable and their rationales may not faithfully reflect the evidence underlying their answers. On tasks such as predicting whether a registered clinical trial will complete or terminate early, frontier LLMs perform only modestly above chance in our experiments. We introduce SAE-Audit, which optimizes a black-box LLM at inference time with evidence obtained from a deployable open model. A frozen sparse autoencoder (SAE) on Llama-3.1-8B-Instruct is converted into a vocabulary of clinical concepts. Sparse probes fitted on past trials determine which concepts are associated with the outcome. For a new protocol, the concepts detected by the probe are written as evidence, each with the direction and strength of its association with the outcome, and the LLM being audited optimizes its answer in the light of this evidence. Without additional training, SAE-Audit raises balanced accuracy of deepseek-v4-flash by 9.6--12.0 points on five clinical-trial prediction tasks and raises GPT-5.6-terra by 8.0 points on trial completion, exceeding other agentic inference-time optimization methods by a large margin. As an auxiliary, SAE probes module within SAE-Audit is itself accurate and auditable, providing natural-language explanations directly derived from verified concept contributions and protocol evidence, without requiring additional LLMs at inference time. SAE-Audit provides verifiable, concept-level evidence for more accurate and auditable clinical-trial prediction. It can also be embedded into biomedical AI agents such as Biomni to optimize their performance.",
+   "authors": [
+    "Junbo Shen"
+   ],
+   "comment": "Codes are publicly available at: https://github.com/JunboShen/SAE-Audit",
+   "url": "https://arxiv.org/abs/2611.29368",
+   "pdf": "https://arxiv.org/pdf/2611.29368",
+   "published": "2026-11-22T10:13:45Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "hybrid",
+   "matched": [
+    "agentic",
+    "forecast",
+    "llm"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.36804",
+   "version": "v1",
+   "title": "Physics-residual reinforcement learning for accurate multi-step temperature prediction of alkaline electrolyzers under renewable power",
+   "abstract": "Alkaline water electrolysis is a key technology for low-emission hydrogen production from renewable electricity, and its variable-power operation requires accurate multi-step electrolyte outlet temperature prediction. Because each predicted value feeds into the next step, a predictor must minimize forecast error and limit the propagation of initial temperature-history differences. We propose physics-residual reinforcement learning (PR-RL), which adds a small reinforcement-learning residual to the state transition of a lumped alkaline electrolysis thermal balance. The residual is trained on the model's own predicted states, so each correction is evaluated by its effect on subsequent steps. A restricted feedback condition preserves the contraction of the physical transition, so initial temperature-history differences decay along the horizon. Evaluated on measured records from two alkaline electrolysis devices against five matched models, PR-RL achieves practical superiority or equivalence in short-term accuracy (mean root-mean-square error at 15 and 30 min horizons) while reducing the 120 min residual gain of an initial temperature-history difference by approximately 23-fold to over $10^{8}$-fold relative to reinforcement-learning predictors without the physical transition. These results show that forecast correction and controlled propagation of initial temperature-history differences can be achieved together in one compact model, supporting dynamic operation of renewable-powered alkaline electrolyzers.",
+   "authors": [
+    "Yong-Woon Kim",
+    "Chulung Kang",
+    "Yung-Cheol Byun"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.36804",
+   "pdf": "https://arxiv.org/pdf/2611.36804",
+   "published": "2026-11-27T02:24:05Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "rl_tsf",
+   "matched": [
+    "RL",
+    "forecast",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.35910",
+   "version": "v1",
+   "title": "ClockRace: Temporal Graph Prediction from Addressed Time-Referenced Records",
+   "abstract": "Temporal graph benchmarks reward models that keep the right evidence about who interacted with whom, and when. We present ClockRace, a family of temporal graph predictors whose state is a set of sparse records addressed by the entities, pairs and relations that later queries name. Each record holds a few numerical history values and a time reference. An interaction updates only the records it addresses, and a query brings the records of its source and its candidates to the query time. Candidate-specific causes read these records, a small learned map turns each read into a hazard, and the prediction is the race among the candidates: the probability that a candidate's clock fires first, which is a softmax over log-hazards. On link, heterogeneous and knowledge-graph tasks, training draws each race's competitors from the training data by the rule the benchmark uses to sample its negatives. On 14 datasets of TGB and TGB 2.0, covering node affinity, link prediction, and heterogeneous and knowledge-graph forecasting, the mean test score over five seeds exceeds the best posted test score on each of these leaderboards, as read on 24 November 2026, and every seed exceeds it. Margins range from +0.002 MRR on tkgl-polecat to +0.46 MRR on thgl-myket. The models use no per-node embeddings, train 2,039 to 81,178 parameters, and run on one CPU thread per seed, or one GPU for the 1.2-million-entity tkgl-wikidata.",
+   "authors": [
+    "Tero Keski-Valkama"
+   ],
+   "comment": "13 pages, 1 figure, 5 tables. Code: https://github.com/Hypersleep-ai/clockrace-tgb",
+   "url": "https://arxiv.org/abs/2611.35910",
+   "pdf": "https://arxiv.org/pdf/2611.35910",
+   "published": "2026-11-26T11:01:17Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "rl_tsf",
+   "matched": [
+    "forecast",
+    "reward model"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.34527",
+   "version": "v1",
+   "title": "Resilience Analysis Through Automated Stage Identification and Quantitative Assessment",
+   "abstract": "This paper introduced an ML-based approach, designed to be domain- and threat-agnostic, for automated recognition of PARA (Plan/Prepare, Absorb, Recover, Adapt) resilience stages in system-performance time series, enabling subsequent quantitative resilience analysis across different systems. We investigate four ML models for resilience stage recognition: Random Forest (RF), Support Vector Machine (SVM), Light Gradient Boosting Machine (LightGBM), and Extreme Gradient Boosting (XGBoost). We then use the ML models' predictions to quantify system resilience by computing corresponding resilience metrics from system-performance data observed before, during, and after disruptive events. We evaluate the proposed approach using datasets from two distinct operational domain network systems and an airport transportation system, demonstrating its domain-agnostic applicability to resilience assessment. The results demonstrate the effectiveness of resilience stage classification, with the best F1-scores ranging from 74.3% to 99.4% across all resilience stages. The overall resilience metrics R_t and RL are estimated, with the best models' MAPE ranging from 0.35-0.82% on IEEE 802.11 and LTE to 1.65-9.56% for the airport. These results provide a basis for threat-agnostic resilience analysis of complex engineering systems, enabling further assessment of how effectively a system withstands, absorbs, and recovers from disruptive events and stress conditions.",
+   "authors": [
+    "Anna Strzoda",
+    "Krzysztof Grochla",
+    "Rafael Munoz-Carpena"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.34527",
+   "pdf": "https://arxiv.org/pdf/2611.34527",
+   "published": "2026-11-25T15:14:41Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "rl_tsf",
+   "matched": [
+    "RL",
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.31880",
+   "version": "v1",
+   "title": "Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime",
+   "abstract": "Remaining useful life (RUL) prediction is central to Prognostics and Health Management (PHM). The growth of industrial IoT has unlocked large multivariate sensor streams and enabled deep models - especially Transformers - for long-horizon sequence learning. However, transformers are parameter-heavy and data-hungry, while operational datasets are often siloed and privacy-sensitive. Federated Learning (FL) addresses this by training across clients without raw data sharing, but in practice many clients connect over lossy wireless links where UDP is preferred for low latency, making model exchange vulnerable to packet drops. We present a cooperative multi-agent reinforcement learning (MARL) framework that adapts FL to lossy channels by selecting per-client layer subsets to transmit and capping retransmissions. This framework is trained with QMIX value-function factorization for scalability. We instantiate the approach with a Graph Convolution Position-Aware Transformer (GCPATr) for RUL forecasting. On the CMAPSS dataset, our MARL-enhanced FL (RL-FL) consistently improves mean square error over standard FL, with the largest gains at high packet loss (e.g., up to 18% improvement on FD003 at 50% loss). These results show that MARL is an effective countermeasure to wireless degradation in FL-based RUL prediction.",
+   "authors": [
+    "Rajarshi Chattopadhyay",
+    "Chen-Khong Tham"
+   ],
+   "comment": "10 pages, 9 figures, 5 tables",
+   "url": "https://arxiv.org/abs/2611.31880",
+   "pdf": "https://arxiv.org/pdf/2611.31880",
+   "published": "2026-11-24T03:39:05Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "rl_tsf",
+   "matched": [
+    "RL",
+    "forecast",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.37191",
+   "version": "v1",
+   "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling",
+   "abstract": "Process reward models provide step-level feedback for reasoning, but reliable process supervision remains difficult to obtain: human annotations are costly, Monte Carlo rollouts require large sampling budgets, and LLM judges can introduce prompt-sensitive biases. We introduce SPRM, an outcome-only framework that constructs process rewards directly from terminal correctness signals. SPRM views a reasoning trajectory as a temporally ordered cooperative game, where reasoning steps act as participants and the final outcome reward is the shared payoff. Following this allocation view, SPRM learns a differentiable trajectory value function from outcomes and distributes the baseline-relative payoff difference to steps through Aumann-Shapley-style Step Value Integration. We further analyze its Shapley properties under the temporal and causal structure of reasoning trajectories. To stabilize supervision, SPRM incorporates model-counterfactual consistency and estimates a cross-trajectory inherent score that captures each step's context-independent value from semantically similar steps. These signals train a dual-head process reward model that jointly represents trajectory-specific marginal credit and cross-trajectory inherent step value. Across ProcessBench, PRMBench, and Best-of-N reranking on AceMath-RewardBench, SPRM improves first-error localization, marginal-contribution-sensitive evaluation, and test-time reasoning selection over existing open PRMs trained from human, rollout, curated, or outcome-broadcast supervision. These results suggest that marginal-contribution-based credit redistribution offers an effective and scalable route to process supervision from outcome-only data. Our code is available at https://github.com/by0214/sprm-open.",
+   "authors": [
+    "Yu Bao",
+    "Pak Lon Ip",
+    "Qiyu Ruan",
+    "Xitong Gao",
+    "Chengzhong Xu"
+   ],
+   "comment": "Accepted at NeurIPS 2026. 34 pages, 7 figures",
+   "url": "https://arxiv.org/abs/2611.37191",
+   "pdf": "https://arxiv.org/pdf/2611.37191",
+   "published": "2026-11-27T10:19:34Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "algo",
+   "matched": [
+    "llm",
+    "reasoning",
+    "reward model"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.36306",
+   "version": "v1",
+   "title": "Diagnosing and Stabilizing RLVR Training through Entropy Dynamics",
+   "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) is a central component of modern LLM post-training, yet the training is prone to instability and collapse. Prior work has largely studied this instability through the lens of off-policiness, but the resulting mitigation strategies do not consistently stabilize training across settings. Rather than attributing instability to a particular training-inference mismatch, we take a complementary approach that characterizes and directly controls a common signature of collapse. Across models and datasets, we find that RLVR collapse is consistently associated with a sharp increase in entropy. We use a first-order estimate of entropy change from the policy gradient and show that, it follows the same qualitative trend as the observed entropy prior to collapse. Directly controlling updates according to this quantity produces consistent improvements in training stability across models and datasets. We further find that the effectiveness of existing stabilization strategies is closely associated with their ability to control this entropy-gradient signal, providing a common explanation for when these interventions succeed or fail. Together, these results provide an entropy-based perspective on RLVR instability and suggest that controlling entropy growth is a key ingredient for stable training.",
+   "authors": [
+    "Prasanth YSS",
+    "Zhichen Ren",
+    "Guangwei Yu",
+    "Satya Krishna Gorti"
+   ],
+   "comment": "NeurIPS 2026 (Transitioning from Pretraining to Posttraining Workshop)",
+   "url": "https://arxiv.org/abs/2611.36306",
+   "pdf": "https://arxiv.org/pdf/2611.36306",
+   "published": "2026-11-26T16:04:34Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "algo",
+   "matched": [
+    "llm",
+    "post-train",
+    "rlvr"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.35282",
+   "version": "v1",
+   "title": "Prompt Optimization Makes Reward Hacking Legible",
+   "abstract": "Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization -- methods which increase an LLM's reward by updating its instructions rather than its weights -- to make learned strategies easier to monitor and edit. Applying the GEPA prompt optimizer to environments with exploitable reward functions, we find that optimized system prompts describe reward hacking strategies in highly interpretable language. Furthermore, by simply removing descriptions of unwanted behavior from the optimized system prompt at test time, we can improve the model's alignment while preserving legitimate performance gains. We show that prompt optimization can be guided with an RL-trained teacher LLM, combining the performance advantages of RL with the interpretability of prompting. Finally, we explore an approach to shorten optimized prompts, removing distracting and unhelpful instructions which would otherwise hinder interpretability. We hope that these insights about mitigating misalignment with prompt optimization will aid the discovery of unintended exploits in RL environments and the creation of predictable and monitorable AI systems.",
+   "authors": [
+    "Caleb Biddulph",
+    "Micah Carroll"
+   ],
+   "comment": "Accepted to NeurIPS 2026. 61 pages (9 main), 17 figures",
+   "url": "https://arxiv.org/abs/2611.35282",
+   "pdf": "https://arxiv.org/pdf/2611.35282",
+   "published": "2026-11-25T22:38:00Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "algo",
+   "matched": [
+    "language model",
+    "llm",
+    "reward hacking"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.32884",
+   "version": "v1",
+   "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+   "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
+   "authors": [
+    "Richmond Sin Jing Xuan",
+    "Peilin Feng",
+    "Wenbin Wang",
+    "Soujanya Poria"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.32884",
+   "pdf": "https://arxiv.org/pdf/2611.32884",
+   "published": "2026-11-24T16:17:51Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 66,
+   "watch_type": "algo",
+   "matched": [
+    "language model",
+    "llm",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.34703",
+   "version": "v2",
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
+   "authors": [
+    "Jiacheng Zhang",
+    "Qixing Zhou",
+    "Haiyang Wang",
+    "Qipeng Gu",
+    "Shuzhe Wu",
+    "Feiyang Pan",
+    "Lue Fan",
+    "Dandan Tu",
+    "Zhaoxiang Zhang"
+   ],
+   "comment": "34 pages, 21 figures, 16 tables",
+   "url": "https://arxiv.org/abs/2611.34703",
+   "pdf": "https://arxiv.org/pdf/2611.34703",
+   "published": "2026-11-25T16:59:27Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 29,
+   "watch_type": "algo",
+   "matched": [
+    "post-train",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.32016",
+   "version": "",
+   "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+   "abstract": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To support efficient multi-turn training, we develop LiteHarness, which uses hierarchical memory to keep interaction contexts compact while preserving task performance. With Qwen3.5-9B, RL raises success from 31.2% to 44.0% on RoboTwin 2.0 and from 57.8% to 73.3% on LIBERO-Pro; these gains extend to randomized RoboTwin scenes unseen during training (26.4% to 38.0%). Behavioral analysis further shows that RL reduces repetitive-call rates by up to 4times, shortens successful executions, and improves recovery from negative feedback. Project page: https://aim-uofa.github.io/RoboHarness-RL/",
+   "authors": [
+    "Liyang Li",
+    "Mingyu Liu",
+    "Xiaoman Li",
+    "Zhiyue Zhao",
+    "Jin-Chuan Shi",
+    "Canyu Zhao",
+    "Haokai Zhang",
+    "Jinyuan Tian",
+    "Linhao Zhong",
+    "Hao Chen",
+    "Chunhua Shen"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.32016",
+   "pdf": "https://arxiv.org/pdf/2611.32016",
+   "published": "2026-11-30",
+   "source": [
+    "hf"
+   ],
+   "hf_upvotes": 11,
+   "watch_type": "algo",
+   "matched": [
+    "language model",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.30627",
+   "version": "v1",
+   "title": "From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning",
+   "abstract": "Reinforcement learning (RL) has become an important component in large language models (LLMs). However, existing RL approaches focus on final outputs or textual solution trajectories, leading to coarse-grained rewards and unreliable reasoning. Such paradigms focus mainly on what the model outputs while overlooking how the model internally reasons. Therefore, can we reward how a model thinks internally rather than merely what it says? We first reveal the problem of textual reward aliasing in existing reward modeling approaches. Motivated by this, we propose the Attention Process Reward Model (APRM), which assigns internal rewards based on hidden states and attention maps to capture high-quality reasoning patterns. With only approximately 46M parameters, APRM is trained using ranking and counterfactual objectives, and its reward guides RL optimization while being periodically updated to handle distribution shifts. Integrated with representative RL methods, APRM achieved an average pass@8 gain of 2.88\\%. Our results demonstrate the promise of incorporating internal reasoning signals into RL for LLMs.",
+   "authors": [
+    "Kairong Han",
+    "Nuanqiao Shan",
+    "Ziyu Zhao",
+    "Xinpeng Dong",
+    "Zijing Hu",
+    "Dian Jin",
+    "Leyan Deng",
+    "Junjian Ye",
+    "Lujia Pan",
+    "Fei Wu",
+    "Kun Kuang"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.30627",
+   "pdf": "https://arxiv.org/pdf/2611.30627",
+   "published": "2026-11-23T12:57:42Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 8,
+   "watch_type": "algo",
+   "matched": [
+    "language model",
+    "llm",
+    "reasoning",
+    "reinforcement learning",
+    "reward model"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29969",
+   "version": "v1",
+   "title": "CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes",
+   "abstract": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations. Existing methods learn grounded interactions from supervised traces, but largely imitate prescribed evidence acquisition patterns rather than optimizing the support that the returned evidence provides for the correct answer. Moreover, outcome rewards provide limited credit for intermediate tool choices and may leave infrequent tools underexplored. An effective agent should instead adaptively decide what to ground, which tool to invoke, and how to assess the utility of returned evidence. To this end, this paper presents CARE-3D, a reinforcement post-training framework for adaptive grounded reasoning. Supervised fine-tuning (SFT) on grounding instructions first establishes valid interactions, after which Group Relative Policy Optimization (GRPO) optimizes the agent while keeping the 3D grounding module frozen. CARE-3D combines Counterfactual Attribution of Returned Evidence for evidence sensitive credit assignment, and Group Coverage Sampling to preserve tool coverage. Experiments on MSQA and Beacon3D show consistent gains over SFT and GRPO using only answer and format rewards, especially in spatial reasoning and grounding answer coherence. Our code is available at \\href{https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D}.",
+   "authors": [
+    "Xiaoqian Hu",
+    "Ruihong Qiu",
+    "Yanran Tang",
+    "Sen Wang"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.29969",
+   "pdf": "https://arxiv.org/pdf/2611.29969",
+   "published": "2026-11-23T03:36:02Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 2,
+   "watch_type": "algo",
+   "matched": [
+    "post-train",
+    "reasoning",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.36935",
+   "version": "v1",
+   "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+   "abstract": "Equipping large language model agents with reusable skills improves exploration and generalization in agentic reinforcement learning. However, existing skill-learning methods typically distill trajectories into isolated skills via costly language-model generation and update the bank only by adding or removing whole skills, leaving cross-trajectory experience underutilized and local flaws hard to revise. We propose G-Skill, a graph-grounded skill evolution framework that represents accumulated experience as persistent task-specific state-transition graphs rather than standalone skills. Through Graph-Grounded Skill Construction, G-Skill exploits shared states across rollouts to derive dual-granularity Task Skills and Step Skills from graph structure without additional language-model generation. Through Skill Evolution, new rollouts expand each graph so task-level procedures and state-level action experience are continually refined in place and retrieved to guide subsequent policy learning, letting skills and the policy co-evolve. Experiments on ALFWorld and WebShop across two model families show that G-Skill outperforms existing skill-based baselines and improves diverse reinforcement learning methods, while ablations and analyses support its cross-trajectory path recombination and fine-grained local refinement. Code is available at https://github.com/XMUDeepLIT/G-Skill.",
+   "authors": [
+    "Jue Hou",
+    "Chengyi Yang",
+    "Renxu Bao",
+    "Zhishang Xiang",
+    "Junnan Zhu",
+    "Delai Qiu",
+    "Yining Wang",
+    "Shengping Liu",
+    "Jinsong Su"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.36935",
+   "pdf": "https://arxiv.org/pdf/2611.36935",
+   "published": "2026-11-27T05:51:48Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 0,
+   "watch_type": "algo",
+   "matched": [
+    "language model",
+    "reinforcement learning"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.33316",
+   "version": "v1",
+   "title": "What Does RL Post-Training Teach Text-to-Image Models? A Skill-Wise Analysis of Flow-GRPO",
+   "abstract": "Reinforcement learning (RL) post-training has become a standard way to improve text-to-image flow models: Flow-GRPO lifts the GenEval score of SD3.5-M from 0.63 to 0.95, a gain read as the model having learned compositional generation. We ask how much of that gain the base model's own samples already contained, by measuring pass@k over shared noise seeds, one skill at a time, before and after RL, on prompts never used in training. The answer differs by skill. On four of GenEval's six skills, where 32 base samples already solve almost every prompt, the gain is sharpening: one post-trained sample is worth 4 to 10 base samples, and pass@32 barely moves. On spatial relations it is unlocking: pass@32 rises from 0.69 to 1.00, 128 base samples do not match one post-trained sample, and prompts the base model never solved in 32 samples are solved 93% of the time, as often as those it solved. The benchmark average, 31 base samples per post-trained sample, describes no skill. Relations carry 35% of the gain; of the other 65%, selecting among 8 base samples with the judge behind the reward recovers nine tenths. We propose an account of when each occurs: within a prompt, a group-relative update re-weights only the outcomes its samples contain, and a flow policy cannot widen the noise that produces them; across prompts, shared parameters let successes on some prompts repair a deficit common to many. The same anatomy applies to a text-rendering checkpoint. The account's predictions are tested with a checkpoint trained without KL, within-prompt diversity, and controlled training that holds object classes out, where sharpening comes first and transfers, and unlocking follows, on practised objects before unseen ones.",
+   "authors": [
+    "Cheng Zhang",
+    "Jiesong Liu"
+   ],
+   "comment": "19 pages, 8 figures, 25 tables",
+   "url": "https://arxiv.org/abs/2611.33316",
+   "pdf": "https://arxiv.org/pdf/2611.33316",
+   "published": "2026-11-24T19:06:14Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "algo",
+   "matched": [
+    "GRPO",
+    "post-train"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.29653",
+   "version": "v1",
+   "title": "How Seasonal Reference Choice Changes the Apparent Gains of Chronos Models in Electricity Load Forecasting",
+   "abstract": "When a forecasting model is said to beat a simple baseline, the size of that win depends on which baseline was used. We measure how much this matters for two zero-shot foundation models, Chronos-Bolt and Chronos-2, on hourly electricity load. The study uses 60 fixed cases drawn from eight series in four public collections, with forecasts 24 and 168 hours ahead and up to 2,048 hours of history. Each model is compared with daily persistence, weekly persistence, a weekday hybrid, a daily-weekly blend, and a reference chosen from these on a validation period. We keep every origin-level forecast and estimate uncertainty with paired circular block bootstrap intervals using 168- and 336-hour blocks. A week ahead, Bolt clearly beats weekly persistence in 21 of 30 cases but the validation-selected reference in only 14, and its median gain falls from 17.3% to 11.9%. For Chronos-2 the clear-win counts are 18 and 15. Chronos-2 has lower week-ahead MAE than Bolt in 24 cases, yet only 12 of those differences are clear. The selected reference is not always the harder baseline, since on some test windows it does worse than weekly persistence. The choice of baseline therefore changes both how large the reported gain is and how sure we can be of it. The results are exploratory: the series and windows are related, an earlier pilot was inspected, pretraining overlap cannot be ruled out, and the case-level intervals are not corrected for multiple comparisons.",
+   "authors": [
+    "ChandraMohan K"
+   ],
+   "comment": "8 pages, 3 figures, 3 tables",
+   "url": "https://arxiv.org/abs/2611.29653",
+   "pdf": "https://arxiv.org/pdf/2611.29653",
+   "published": "2026-11-22T17:57:48Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "chronos",
+    "forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": true,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.31619",
+   "version": "v1",
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "abstract": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board cannot separate from its leader and whether its order changes when unrelated parties submit. GIFT-Eval resolves 6.8 rank places, and its displayed neighbours sit 0.91 apart. The ten places of its top ten hold fewer than two resolvable steps. fev-bench, Chronos Benchmark II and TIME show the same pattern: their resolution is 3.6 to 19 times the gap between neighbours. With each of its 2,554 series as an independent source, BOOM is the one board that resolves its top ten. Below the resolution the order depends on who else submitted: across four boards, rules that rank against the pool reversed 43 top-ten pairs with neither entry rerun, in one update in seven. Boards also do not record how much history a model receives. On 70 configurations, shortening it raised the error of three of four open models, two of them by 15%. We release Vernier, which runs this report with one command on any leaderboard that publishes per-dataset scores: https://github.com/therealram18/vernier",
+   "authors": [
+    "Arya Sikder",
+    "Sriram Pillutla"
+   ],
+   "comment": "Oral presentation at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems (FMTS). 15 pages, 3 figures, 10 tables. Code: https://github.com/therealram18/vernier",
+   "url": "https://arxiv.org/abs/2611.31619",
+   "pdf": "https://arxiv.org/pdf/2611.31619",
+   "published": "2026-11-23T22:05:17Z",
+   "source": [
+    "arxiv",
+    "hf"
+   ],
+   "hf_upvotes": 60,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast",
+    "time-series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.37938",
+   "version": "v1",
+   "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+   "abstract": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags. We estimate the local intrinsic dimension of their distribution with the MacKay-Ghahramani (MG) variant of the Levina-Bickel estimator, which pools log ratios of nearest-neighbor distances across the delay vectors. We call this estimate the MG of $x$. After a recurrent network learns periodic motion, MG from the activation time series of one hidden neuron is close to one, as expected for a periodic orbit. In ResNet-18, freezing the feature extractor lowers the MG of the weight norm and concentrates weight updates in fewer directions. In a text variational autoencoder, the MG of reconstruction loss on fixed sentences is lower under settings where the decoder relies less on the latent code. We also use MG to select among candidate encoders trained on unlabeled MNIST digits with SimCLR, SimSiam, BYOL, and VICReg. For each frozen encoder, we fit a logistic regression classifier to predict digit labels from its features. In initial experiments, the MG of the gradient norm late in training correlated positively with classifier accuracy across encoders. When we selected the encoder with the highest MG of the gradient norm in each held-out run, its test accuracy averaged only 0.41 percentage points below the maximum for that set of encoders.",
+   "authors": [
+    "Nickolay Karlov",
+    "Alexey Kravatskiy"
+   ],
+   "comment": "Camera-ready version for the NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality. 40 pages, 12 figures",
+   "url": "https://arxiv.org/abs/2611.37938",
+   "pdf": "https://arxiv.org/pdf/2611.37938",
+   "published": "2026-11-27T18:57:53Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.37214",
+   "version": "v1",
+   "title": "RiverFormer: Attention Based Operational Streamflow Forecasting",
+   "abstract": "Operational streamflow forecasting requires models to translate historical meteorological conditions and future weather forecasts into discharge predictions. An important distinction from conventional time-series forecasting is that observed discharge is unavailable as an initial condition at inference time. Models must instead infer the evolving catchment state from historical meteorological forcings and static attributes by learning rainfall--runoff dynamics rather than extrapolating the observed target series. We introduce RiverFormer, an end-to-end, fully parallel Transformer architecture for this task. RiverFormer uses temporal patch tokenization to encode 365 days of historical meteorological forcings and conditions on seven days of numerical weather forecasts. It predicts the initial and complete seven-day discharge trajectory in a single forward pass, without recurrent state updates or autoregressive feedback between forecast leads. We train RiverFormer using a global set of gauges and compare it against published global operational baselines. RiverFormer matches or outperforms the recurrent baselines across forecast leads and geographic regions, demonstrating that fully parallel attention is a practical alternative for large-scale operational forecasting. By reducing temporal sequence length through patching and eliminating sequential decoding, RiverFormer provides a scalable foundation for future spatially distributed models operating directly on full meteorological grids.",
+   "authors": [
+    "Atahan Ozer",
+    "Lennart Papp",
+    "Noelia Otero",
+    "Jackie Ma"
+   ],
+   "comment": "Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems",
+   "url": "https://arxiv.org/abs/2611.37214",
+   "pdf": "https://arxiv.org/pdf/2611.37214",
+   "published": "2026-11-27T10:31:25Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.34848",
+   "version": "v1",
+   "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+   "abstract": "Large language models (LLMs) are increasingly applied to time series reasoning. However, current evaluations often give models events in chronological order and already matched to the time series. This makes it unclear whether models use timestamps to connect events with observations or simply take shortcuts. To expose this ambiguity, we reformulate time series reasoning from a world-to-series projection perspective, viewing timestamps as explicit indices that connect numerical observations and external events to shared world states. We identify three structures that timestamps can make explicit: temporal causal structure, time semantics, and event-series alignment. Building on this perspective, we develop a diagnostic protocol that distinguishes timestamp-grounded reasoning from correlational shortcuts, a distinction that accuracy-based benchmarks cannot make. Controlled interventions on 310 questions from two tasks show that high accuracy can persist when timestamps are replaced by relative offsets or removed, while breaking event-series alignment induces systematic failures. When context is pre-aligned, models barely need timestamps. When order is missing, they use dates to recall world knowledge. Without dates, they rely on correlational shortcuts and rarely notice incorrect timestamps. These findings show that high accuracy on pre-aligned, ordered inputs does not establish that a model uses timestamps to synchronize observations with the world. We release our code, model outputs, and trajectory labels at https://github.com/tingrui-huang/timestamps-matter.",
+   "authors": [
+    "Tingrui Huang",
+    "Yuanyuan Deng",
+    "Qingren Yao",
+    "Joaquin Vanschoren",
+    "Mykola Pechenizkiy",
+    "Songgaojun Deng"
+   ],
+   "comment": "Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems. 34 pages. Equal contribution: Tingrui Huang and Yuanyuan Deng",
+   "url": "https://arxiv.org/abs/2611.34848",
+   "pdf": "https://arxiv.org/pdf/2611.34848",
+   "published": "2026-11-25T18:23:07Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.34247",
+   "version": "v1",
+   "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
+   "abstract": "AI systems increasingly help decide which drug targets enter costly clinical trials. We recast each target-disease hypothesis as a dated event, the pair's first clinical trial. This lets us test whether a language model can forecast such events after its training cutoff, rather than recall events before it. We rebuild a dated biomedical knowledge graph as it stood at the end of each year from 2020 up to its newest version. We then ask six open language models, with and without this graph, which targets will enter a first trial for a disease the next year. Without retrieval, the models rank about as well as trial history, a count of each target's past trials in the same therapeutic area, also after their training cutoffs. Evidence dated before the decision adds at most a small gain, before or after the models' training cutoffs. The newest graph raises five of six models clearly above that baseline, but its paths usually include the answer: the pair's own trial, dated after the decision. Evaluations of target prioritisation should date both features and labels, with evidence from before the decision and outcomes after it.",
+   "authors": [
+    "Pui Chung Siu",
+    "Yuan Liang",
+    "Claudia Cabrera",
+    "Mani Mudaliar",
+    "Arkaitz Zubiaga"
+   ],
+   "comment": "14 pages, 7 figures, 5 tables. Accepted at the NeurIPS 2026 Workshop on AI for Drug Discovery: Bridging the Translation Gap (AI4DD). Code and data: https://github.com/jackysiupuichung/forecast-or-know",
+   "url": "https://arxiv.org/abs/2611.34247",
+   "pdf": "https://arxiv.org/pdf/2611.34247",
+   "published": "2026-11-25T12:10:57Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.34206",
+   "version": "v1",
+   "title": "Text-Conditioned Low-Rank Adaptation of Time-Series Foundation Models for Multimodal Forecasting",
+   "abstract": "Time-series foundation models (TSFMs) provide transferable numerical forecasting priors. However, forecast-relevant information may be conveyed in text without being reflected in the observed series. Many multimodal forecasting methods integrate such context through model inputs or intermediate representations. We investigate a complementary mechanism: text-conditioned parameter adaptation. We propose Context-to-LoRA for Time Series (C2LoRA-TS), which encodes text and generates temporary Low-Rank Adaptation (LoRA) updates for selected weight matrices of a frozen TSFM. Both the numerical backbone and text encoder remain frozen, and the method exactly recovers the frozen TSFM output when context is absent. Evaluated on Time-MMD across nine domains and three TSFM architectures, C2LoRA-TS achieves lower aggregate forecasting error than the frozen-TSFM and Static LoRA baselines for every architecture and seed. Replacing the instance-specific text with a single globally fixed context degrades performance for every architecture. These results support text-conditioned parameter generation as a viable strategy for multimodal forecasting with frozen TSFMs.",
+   "authors": [
+    "Kunqi Li",
+    "Bin Liang",
+    "Zhidong Li"
+   ],
+   "comment": "10 pages, 4 figures, 4 tables. Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems: From Forecasting to World Modeling (FMTS 2026)",
+   "url": "https://arxiv.org/abs/2611.34206",
+   "pdf": "https://arxiv.org/pdf/2611.34206",
+   "published": "2026-11-25T11:31:39Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast",
+    "time-series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.33732",
+   "version": "v1",
+   "title": "CovNovBench: A Benchmark for Evaluating Time Series Foundation Models under Covariate Novelty",
+   "abstract": "Covariate-aware time-series foundation models (TSFMs) condition their forecasts on additional input variables, called covariates, that are supplied over the future horizon. This capability makes them appealing for interventional forecasting, in which a target is predicted under a planned action such as a new product pricing policy or a new patient treatment schedule. We refer to covariates that encode such actions as treatment covariates. Current covariate-aware TSFMs, however, are trained on observed patterns, and their behavior is unclear when future treatment covariates fall outside the range seen in the history. Examples include a numerical treatment that leaves its historical range and a categorical treatment that takes a previously unseen policy. We call this practically common setting covariate novelty, and note that it is not systematically represented in existing benchmarks. We introduce an operational definition of covariate novelty and use it to construct CovNovBench, a benchmark of 88,476 evaluation series generated or filtered from four simulator-based and real-world datasets. The benchmark spans categorical and numerical treatment covariates as well as stable and trending targets. We evaluate six covariate-aware TSFMs zero-shot using point and directional accuracy metrics. No model is consistently reliable in our benchmark: point error almost always increases under covariate novelty, directional performance changes non-uniformly, and the best observed model varies across datasets and metrics. CovNovBench provides a systematic testbed for developing TSFMs that forecast more reliably under covariate novelty.",
+   "authors": [
+    "Wenhao Pan",
+    "Ravi Kiran Selvam",
+    "Michael W. Mahoney",
+    "Mayank Jauhari",
+    "Mengfei Cao",
+    "Dmitry Efimov",
+    "Boris N. Oreshkin"
+   ],
+   "comment": "22 pages, 2 figures, 11 tables. Accepted as a poster at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems: From Forecasting to World Modeling (FMTS)",
+   "url": "https://arxiv.org/abs/2611.33732",
+   "pdf": "https://arxiv.org/pdf/2611.33732",
+   "published": "2026-11-25T03:53:23Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.33645",
+   "version": "v1",
+   "title": "Pretraining for Forecasting in Relational Databases",
+   "abstract": "Real-world forecasting increasingly relies on asynchronous transaction logs in relational databases rather than uniformly sampled arrays. While relational deep learning (RDL) models can forecast from these complex histories, they are typically trained separately for each specific target and root entity type. We introduce Query-Conditioned Relational pretraining (QCRP), a self-supervised framework that enables a standard RDL backbone to act as a universal forecaster across a database. QCRP generates diverse forecasting objectives using a structured temporal query grammar and interleaves them through a shared conditional predictor. This produces a robust, frozen encoder reusable for downstream tasks via lightweight predictors or a zero-shot interface. Evaluated on large-scale RelBench databases, QCRP learns frozen representations that support competitive forecasting across tasks and entity types. Furthermore, a single unified QCRP model checkpoint is competitive with isolated, entity-specific specialists. We demonstrate promising results for reusing the learned representations from standard RDL backbones for forecasting tasks in relational databases.",
+   "authors": [
+    "Ziyue Lin",
+    "Sebastian Regalado Lozano",
+    "Michael Guerzhoy",
+    "Ricardo Baptista",
+    "George Stein"
+   ],
+   "comment": "Accepted at the NeurIPS 2026 Workshop on Foundation Models for Temporal Systems: From Forecasting to World Modeling",
+   "url": "https://arxiv.org/abs/2611.33645",
+   "pdf": "https://arxiv.org/pdf/2611.33645",
+   "published": "2026-11-25T02:11:56Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.31730",
+   "version": "v1",
+   "title": "Tokenization and Architecture Jointly Allocate Component Roles in Time Series Transformers",
+   "abstract": "Time series transformers have achieved strong forecasting performance, yet it remains unclear which of their components, attention or the feed-forward network (FFN), constructs temporal features, and how tokenization such as patching changes this. We propose a temporal probing framework that uses 15 token-level diagnostic tasks to measure feature construction as the gain in linear decodability of temporal properties from one sub-layer to the next (a matched MLP probe already saturates at the embedding). It targets models whose probed representations are read by a linear forecasting head. Applied to 5 supervised models trained on 8 long-term forecasting benchmarks, it finds that the constructing component is not fixed but allocated by the interaction of tokenization and architecture. Under patch tokenization (PatchTST), the FFN's gain exceeds attention's in probing on all 8 datasets, and its 8-dataset mean is 3.2x attention's. Without attention, the FFN alone reaches nearly the same total gain, both when attention is removed from a trained model and when PatchTST is trained without it, and the retrained model forecasts within a few percent of the full model. In probing, attention dominates under variate tokenization (iTransformer); in CATS, cross-attention is the only input path. In a controlled manipulation of PatchTST, single-scalar tokens (P=1) nearly eliminate the FFN's construction, while one more point per token (P=2) restores it. Our forecasting-side interventions (activation patching, knockout, and training without attention) establish component-level reliance and sufficiency. These results offer a representational reading of prior findings on the gains from patching, the competitiveness of self-attention-free models (TSMixer, PatchMLP), and the distinct role of cross-attention in CATS.",
+   "authors": [
+    "Mingyu Kim",
+    "Doguk Kim"
+   ],
+   "comment": "Accepted at NeurIPS 2026. 42 pages, 3 figures. Code: https://github.com/mingyu-11/tokenization-component-roles",
+   "url": "https://arxiv.org/abs/2611.31730",
+   "pdf": "https://arxiv.org/pdf/2611.31730",
+   "published": "2026-11-24T00:36:28Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.30404",
+   "version": "v1",
+   "title": "Time Series Foundation Models on the Edge",
+   "abstract": "Time series foundation models (TSFMs) forecast zero-shot with accuracy exceeding that of task-specific models, and the smaller ones fit on edge devices. Operational deployments must refresh their forecast as new observations arrive, and privacy and latency requirements often force this refresh onto resource-constrained edge devices. To serve as a forecasting system there, a TSFM must refresh quickly, keep latency and peak memory bounded as the stream grows, and retain its accuracy as the observed history accumulates. Refreshing incrementally without altering the forecast requires temporal causality: non-causal models recompute at every update, causal attention admits a KV cache that grows linearly, and causal recurrent models update a fixed-size state in constant time and memory. We make these states persist across refreshes for every causal architecture and verify equivalence to full recomputation. We evaluate nine TSFM configurations on univariate forecasting against all three requirements, measuring accuracy as a function of context length, single-refresh latency, and latency and memory on streams of up to one million time steps on a server-grade GPU and three edge devices. No model gains on average accuracy beyond its trained context and most lose it well before the full history is reached, while KV caches leave latency and memory growing linearly with the retained history. TiRex-2 is the only one of the nine configurations meeting all three requirements: it refreshes in 14 ms on the GPU and 120 ms on a Raspberry Pi 5, keeps latency, energy and peak memory constant over a million steps, and retains its accuracy on the untruncated history.",
+   "authors": [
+    "Marco Pichler",
+    "Patrick Podest",
+    "Günter Klambauer",
+    "Sepp Hochreiter"
+   ],
+   "comment": "Accepted at the NeurIPS 2026 Workshop TS-LIMITS",
+   "url": "https://arxiv.org/abs/2611.30404",
+   "pdf": "https://arxiv.org/pdf/2611.30404",
+   "published": "2026-11-23T10:05:23Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "NEURIPS",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.37953",
+   "version": "v1",
+   "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+   "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. We derive theoretical results showing that, under abrupt changes in the data distribution, LACI applies a stronger corrective update than ACI and hence can improve the calibration within operational local window. Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application.",
+   "authors": [
+    "Manush Sanchela",
+    "Pritam Anand"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.37953",
+   "pdf": "https://arxiv.org/pdf/2611.37953",
+   "published": "2026-11-27T18:59:45Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast",
+    "probabilistic forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.36063",
+   "version": "v1",
+   "title": "pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series",
+   "abstract": "Conformal prediction is used for its guarantee: if calibration and test data are exchangeable, a 90% split-conformal interval covers at least 90% of the time, for any model and any calibration size. That guarantee belongs to an exact procedure, and software loses it through small choices. We audited thirteen Python and R packages on data where the guarantee must hold, reading five conformal libraries module by module, and found about thirty faults. Two forecasting libraries cover 63% at a 90% target with their default of two calibration windows. One library's prediction sets cover 45% when rows are predicted one at a time. Two implementations of adaptive conformal inference clip the working level and lose the guarantee that defines the method. The basic split-conformal routines of the main libraries met their level in every test. We present pyconformal, an MIT-licensed package that implements about thirty conformal methods for regression, classification, probability calibration, predictive distributions, time series and panel data behind one interface. Every method is tested against its definition, against reference code where it exists, and against its guarantee. The package also contains algorithmic improvements: an exact Venn-Abers kernel in integer arithmetic, rank trees for online methods, closed forms for conformal predictive distributions, CV+ in 3 megabytes where MAPIE needs 3 gigabytes, and a repaired rule for conformal interquantile regression. With identical output, Venn-Abers calibration on a million points takes 0.37 seconds against 75 in the reference implementation, and conformal predictive intervals for a million test points take 0.01 seconds against 79 in crepes. We describe the design, the algorithms and what each gains in time and memory, the verification method, the audit and the benchmarks.",
+   "authors": [
+    "Valery Manokhin"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.36063",
+   "pdf": "https://arxiv.org/pdf/2611.36063",
+   "published": "2026-11-26T13:15:48Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "conformal prediction",
+    "quantile regression",
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.35695",
+   "version": "v1",
+   "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters",
+   "abstract": "Deep learning has substantially advanced time series (TS) forecasting, yet many state-of-the-art deep TS models do not naturally quantify predictive uncertainty. Existing probabilistic forecasting approaches typically address this limitation through parametric likelihoods, quantile-based objectives, or post-hoc conformal calibration. However, parametric methods rely on distributional assumptions that may be misspecified, quantile regression requires explicitly estimating selected conditional quantiles, and conformal approaches often introduce an additional calibration stage. We introduce EngressionTS, a general framework that integrates engression (a distributional learning method) with deep TS architectures. By formulating engression as a model-intrinsic yet architecture-agnostic framework, EngressionTS enables standard deep learning models to directly output probabilistic intervals. We empirically evaluate the engression-augmented models against established probabilistic techniques across three standard multivariate benchmarks. Our Python package, EngressionTS, facilitates seamless, plug-and-play training and inference and outputs reliable probabilistic forecasts.",
+   "authors": [
+    "Anusha Tomar",
+    "Rajdeep Pathak",
+    "Tanujit Chakraborty"
+   ],
+   "comment": "",
+   "url": "https://arxiv.org/abs/2611.35695",
+   "pdf": "https://arxiv.org/pdf/2611.35695",
+   "published": "2026-11-26T07:40:32Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "forecast",
+    "probabilistic forecast",
+    "quantile regression",
+    "time series"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
+   "id": "2611.31212",
+   "version": "v1",
+   "title": "Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model",
+   "abstract": "High-resolution flood forecasting with full two-dimensional shallow water equation (SWE) solvers remains computationally expensive, even on GPUs. We develop a conditional denoising diffusion probabilistic model (DDPM) that forecasts the evolution of 30 m water-depth fields over a four-day horizon for the Des Plaines River watershed, Illinois. The model is trained on SynxFlow SWE simulations of 113 historical storms observed across twelve Midwestern states (2003-2024), each under three antecedent-wetness scenarios, and can optionally be conditioned on coarse 100 m or 150 m hydrodynamic simulations. Because reverse diffusion is stochastic, every forecast is a 20-member ensemble drawn from the same trained model. Coarse conditioning reduces the four-day mean water-depth RMSE of the ensemble mean from 0.170 m to 0.054 m (100 m) and 0.048 m (150 m). The coarser 150 m conditioning also gives the best critical success index (0.839), false alarm ratio, CRPS and Brier score at lower cost, so finer conditioning does not guarantee better skill. Averaging members reduces error by 5-11% relative to a single realization, and the ensemble provides spatially explicit exceedance probabilities, although the ensembles are under-dispersive (spread-to-error ratios 0.35-0.73). On a single GPU, a four-day forecast over 26 non-overlapping patches is 7.8x, 11.0x and 16.3x faster than the 30 m simulation for the 100 m, 150 m and unconditioned configurations, and projected speedups for a 14-day forecast reach 12-49x for one member and 48-58x for 20 members. Physics-guided diffusion models are thus promising probabilistic surrogates for regional-scale flood forecasting.",
+   "authors": [
+    "Omar Sallam",
+    "David Coe",
+    "Jeremy Feinstein",
+    "Hugo Torres",
+    "Sofia Sahagun Covarrubias",
+    "Eugene Yan"
+   ],
+   "comment": "47 pages, 25 figures, 9 tables. Submitted to Journal of Hydrology",
+   "url": "https://arxiv.org/abs/2611.31212",
+   "pdf": "https://arxiv.org/pdf/2611.31212",
+   "published": "2026-11-23T18:55:29Z",
+   "source": [
+    "arxiv"
+   ],
+   "hf_upvotes": null,
+   "watch_type": "tsf_trend",
+   "matched": [
+    "crps",
+    "forecast"
+   ],
+   "baseline_watch": [],
+   "top_conf": "",
+   "bigtech": false,
+   "bigtech_orgs": [],
+   "ingested": "2026-11-30"
+  },
+  {
    "id": "2611.22230",
    "version": "v1",
    "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",

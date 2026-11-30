@@ -1,24 +1,23 @@
 {
- "run_date": "2026-11-23",
+ "run_date": "2026-11-30",
  "hits": [
   {
-   "id": "2611.22230",
-   "title": "Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results",
+   "id": "2611.29859",
+   "title": "Semantic repeatability and reproducibility of GPT-5 and Gemini 3 Flash on H5N1 One Health questions",
    "watch_type": "epi",
    "matched": [
     "influenza"
    ],
-   "url": "https://arxiv.org/abs/2611.22230"
+   "url": "https://arxiv.org/abs/2611.29859"
   },
   {
-   "id": "2611.20352",
-   "title": "EPI-SST: Renewal-Structured State-Space Transformers for Epidemic Forecasting",
+   "id": "2611.33237",
+   "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
    "watch_type": "epi",
    "matched": [
-    "epidemic forecast",
-    "influenza"
+    "disease forecast"
    ],
-   "url": "https://arxiv.org/abs/2611.20352"
+   "url": "https://arxiv.org/abs/2611.33237"
   }
  ]
 }
