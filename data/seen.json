@@ -194,7 +194,21 @@
   "EndForecast": "2026-11-23",
   "TimeSSM-10M": "2026-11-23",
   "Mobius-0.5": "2026-11-23",
-  "Nring-Sampled-0.121pctPerEpoch-30epoch": "2026-11-23"
+  "Nring-Sampled-0.121pctPerEpoch-30epoch": "2026-11-23",
+  "TS-Evolve-v2": "2026-12-07",
+  "TS-Evolve-v1": "2026-12-07",
+  "Chronos-3 (Large)": "2026-12-07",
+  "PSK-Base": "2026-12-07",
+  "PSK-Full": "2026-12-07",
+  "Chronos-3 (Base)": "2026-12-07",
+  "agent-brie-v1": "2026-12-07",
+  "Chronos-3 (Small)": "2026-12-07",
+  "Chronos-3 (Mini)": "2026-12-07",
+  "Chronos-3 (Tiny)": "2026-12-07",
+  "Tafsut-GIFT": "2026-12-07",
+  "ChakraTS-OS-10M": "2026-12-07",
+  "tafsut-legacy": "2026-12-07",
+  "Tafsut-Synth": "2026-12-07"
  },
  "fev": {
   "Chronos-2": "2026-07-06",
@@ -251,6 +265,20 @@
   "timeh2o-v1-tiny": "2026-11-16",
   "Timestral-5M": "2026-11-16",
   "D-wabi": "2026-11-30",
-  "chakrats-os-10m": "2026-11-30"
+  "chakrats-os-10m": "2026-11-30",
+  "Chronos-3 (Large)": "2026-12-07",
+  "Chronos-3 (Base)": "2026-12-07",
+  "Chronos-3 (Small)": "2026-12-07",
+  "Chronos-3 (Mini)": "2026-12-07",
+  "Zitra-Titan-3.5": "2026-12-07",
+  "TSFM-1-224M": "2026-12-07",
+  "TSFM-1-120M": "2026-12-07",
+  "TSFM-1-28M": "2026-12-07",
+  "Chronos-3 (Tiny)": "2026-12-07",
+  "Zitra-Core-3.5": "2026-12-07",
+  "TSFM-1-10M": "2026-12-07",
+  "TSFM-1-4M": "2026-12-07",
+  "PathFM-300M": "2026-12-07",
+  "PathFM-125M": "2026-12-07"
  }
 }

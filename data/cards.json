@@ -3430,8 +3430,22 @@
    "gift": "tafsut"
   },
   "first_seen": "2026-08-16",
-  "status": "pending",
-  "card": null
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: leaderboard entry. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-07",
+  "generated_by": "deterministic-template"
  },
  "timetronv233m": {
   "name": "TimeTron-v2-33M",
@@ -4159,9 +4173,227 @@
  "chakratsos10m": {
   "name": "chakrats-os-10m",
   "sources": {
-   "fev": "chakrats-os-10m"
+   "fev": "chakrats-os-10m",
+   "gift": "ChakraTS-OS-10M"
   },
   "first_seen": "2026-11-30",
+  "status": "pending",
+  "card": null
+ },
+ "tsevolvev2": {
+  "name": "TS-Evolve-v2",
+  "sources": {
+   "gift": "TS-Evolve-v2"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsevolvev1": {
+  "name": "TS-Evolve-v1",
+  "sources": {
+   "gift": "TS-Evolve-v1"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "chronos3large": {
+  "name": "Chronos-3 (Large)",
+  "sources": {
+   "gift": "Chronos-3 (Large)",
+   "fev": "Chronos-3 (Large)"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "pskbase": {
+  "name": "PSK-Base",
+  "sources": {
+   "gift": "PSK-Base"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "pskfull": {
+  "name": "PSK-Full",
+  "sources": {
+   "gift": "PSK-Full"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "chronos3base": {
+  "name": "Chronos-3 (Base)",
+  "sources": {
+   "gift": "Chronos-3 (Base)",
+   "fev": "Chronos-3 (Base)"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "agentbriev1": {
+  "name": "agent-brie-v1",
+  "sources": {
+   "gift": "agent-brie-v1"
+  },
+  "first_seen": "2026-12-07",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 29.4. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "SolvedBy.AI",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-07",
+  "generated_by": "deterministic-template"
+ },
+ "chronos3small": {
+  "name": "Chronos-3 (Small)",
+  "sources": {
+   "gift": "Chronos-3 (Small)",
+   "fev": "Chronos-3 (Small)"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "chronos3mini": {
+  "name": "Chronos-3 (Mini)",
+  "sources": {
+   "gift": "Chronos-3 (Mini)",
+   "fev": "Chronos-3 (Mini)"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "chronos3tiny": {
+  "name": "Chronos-3 (Tiny)",
+  "sources": {
+   "gift": "Chronos-3 (Tiny)",
+   "fev": "Chronos-3 (Tiny)"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tafsutgift": {
+  "name": "Tafsut-GIFT",
+  "sources": {
+   "gift": "Tafsut-GIFT"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tafsutlegacy": {
+  "name": "tafsut-legacy",
+  "sources": {
+   "gift": "tafsut-legacy"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tafsutsynth": {
+  "name": "Tafsut-Synth",
+  "sources": {
+   "gift": "Tafsut-Synth"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "zitratitan35": {
+  "name": "Zitra-Titan-3.5",
+  "sources": {
+   "fev": "Zitra-Titan-3.5"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsfm1224m": {
+  "name": "TSFM-1-224M",
+  "sources": {
+   "fev": "TSFM-1-224M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsfm1120m": {
+  "name": "TSFM-1-120M",
+  "sources": {
+   "fev": "TSFM-1-120M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsfm128m": {
+  "name": "TSFM-1-28M",
+  "sources": {
+   "fev": "TSFM-1-28M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "zitracore35": {
+  "name": "Zitra-Core-3.5",
+  "sources": {
+   "fev": "Zitra-Core-3.5"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsfm110m": {
+  "name": "TSFM-1-10M",
+  "sources": {
+   "fev": "TSFM-1-10M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "tsfm14m": {
+  "name": "TSFM-1-4M",
+  "sources": {
+   "fev": "TSFM-1-4M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "pathfm300m": {
+  "name": "PathFM-300M",
+  "sources": {
+   "fev": "PathFM-300M"
+  },
+  "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "pathfm125m": {
+  "name": "PathFM-125M",
+  "sources": {
+   "fev": "PathFM-125M"
+  },
+  "first_seen": "2026-12-07",
   "status": "pending",
   "card": null
  }
