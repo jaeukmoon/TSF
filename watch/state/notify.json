@@ -1,23 +1,31 @@
 {
- "run_date": "2026-11-30",
+ "run_date": "2026-12-07",
  "hits": [
   {
-   "id": "2611.29859",
-   "title": "Semantic repeatability and reproducibility of GPT-5 and Gemini 3 Flash on H5N1 One Health questions",
-   "watch_type": "epi",
+   "id": "2612.07602",
+   "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+   "watch_type": "baseline",
    "matched": [
-    "influenza"
+    "PostTime",
+    "forecast",
+    "foundation model",
+    "language model",
+    "time series",
+    "tsfm"
    ],
-   "url": "https://arxiv.org/abs/2611.29859"
+   "url": "https://arxiv.org/abs/2612.07602"
   },
   {
-   "id": "2611.33237",
-   "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
-   "watch_type": "epi",
+   "id": "2612.03928",
+   "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
+   "watch_type": "baseline",
    "matched": [
-    "disease forecast"
+    "PostTime",
+    "forecast",
+    "reinforcement learning",
+    "time-series"
    ],
-   "url": "https://arxiv.org/abs/2611.33237"
+   "url": "https://arxiv.org/abs/2612.03928"
   }
  ]
 }
