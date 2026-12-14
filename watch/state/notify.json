@@ -1,31 +1,4 @@
 {
- "run_date": "2026-12-07",
- "hits": [
-  {
-   "id": "2612.07602",
-   "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
-   "watch_type": "baseline",
-   "matched": [
-    "PostTime",
-    "forecast",
-    "foundation model",
-    "language model",
-    "time series",
-    "tsfm"
-   ],
-   "url": "https://arxiv.org/abs/2612.07602"
-  },
-  {
-   "id": "2612.03928",
-   "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models",
-   "watch_type": "baseline",
-   "matched": [
-    "PostTime",
-    "forecast",
-    "reinforcement learning",
-    "time-series"
-   ],
-   "url": "https://arxiv.org/abs/2612.03928"
-  }
- ]
+ "run_date": "2026-12-14",
+ "hits": []
 }
