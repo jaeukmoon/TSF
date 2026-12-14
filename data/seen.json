@@ -208,7 +208,16 @@
   "Tafsut-GIFT": "2026-12-07",
   "ChakraTS-OS-10M": "2026-12-07",
   "tafsut-legacy": "2026-12-07",
-  "Tafsut-Synth": "2026-12-07"
+  "Tafsut-Synth": "2026-12-07",
+  "RegLab-AH-3": "2026-12-14",
+  "LLG": "2026-12-14",
+  "MADI-ST-v1": "2026-12-14",
+  "Zitra-Titan-3.5": "2026-12-14",
+  "Zitra-Core-v3": "2026-12-14",
+  "Zitra-Core-3.5": "2026-12-14",
+  "AugmentedFormer-Plus": "2026-12-14",
+  "AugmentedFormer": "2026-12-14",
+  "CalendarResidualLEAR-v2": "2026-12-14"
  },
  "fev": {
   "Chronos-2": "2026-07-06",
@@ -279,6 +288,8 @@
   "TSFM-1-10M": "2026-12-07",
   "TSFM-1-4M": "2026-12-07",
   "PathFM-300M": "2026-12-07",
-  "PathFM-125M": "2026-12-07"
+  "PathFM-125M": "2026-12-07",
+  "Tafsut-FEV": "2026-12-14",
+  "zip_5m_v01": "2026-12-14"
  }
 }

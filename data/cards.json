@@ -4319,7 +4319,8 @@
  "zitratitan35": {
   "name": "Zitra-Titan-3.5",
   "sources": {
-   "fev": "Zitra-Titan-3.5"
+   "fev": "Zitra-Titan-3.5",
+   "gift": "Zitra-Titan-3.5"
   },
   "first_seen": "2026-12-07",
   "status": "pending",
@@ -4355,7 +4356,8 @@
  "zitracore35": {
   "name": "Zitra-Core-3.5",
   "sources": {
-   "fev": "Zitra-Core-3.5"
+   "fev": "Zitra-Core-3.5",
+   "gift": "Zitra-Core-3.5"
   },
   "first_seen": "2026-12-07",
   "status": "pending",
@@ -4394,6 +4396,172 @@
    "fev": "PathFM-125M"
   },
   "first_seen": "2026-12-07",
+  "status": "pending",
+  "card": null
+ },
+ "reglabah3": {
+  "name": "RegLab-AH-3",
+  "sources": {
+   "gift": "RegLab-AH-3"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 20.8. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "RegLab",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "llg": {
+  "name": "LLG",
+  "sources": {
+   "gift": "LLG"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 28.6. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "BST",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "madistv1": {
+  "name": "MADI-ST-v1",
+  "sources": {
+   "gift": "MADI-ST-v1"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 38.2. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "MADI",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "zitracorev3": {
+  "name": "Zitra-Core-v3",
+  "sources": {
+   "gift": "Zitra-Core-v3"
+  },
+  "first_seen": "2026-12-14",
+  "status": "pending",
+  "card": null
+ },
+ "augmentedformerplus": {
+  "name": "AugmentedFormer-Plus",
+  "sources": {
+   "gift": "AugmentedFormer-Plus"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 118.5. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "ImpactiveAI",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "augmentedformer": {
+  "name": "AugmentedFormer",
+  "sources": {
+   "gift": "AugmentedFormer"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 128.2. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "ImpactiveAI",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "calendarresiduallearv2": {
+  "name": "CalendarResidualLEAR-v2",
+  "sources": {
+   "gift": "CalendarResidualLEAR-v2"
+  },
+  "first_seen": "2026-12-14",
+  "status": "ok",
+  "card": {
+   "one_liner": "Anonymous or undocumented leaderboard submission",
+   "summary": "No public paper, model card, or code is available. Current evidence: GIFT-Eval average rank (CRPS) 155.8. Only leaderboard measurements are reported.",
+   "arch_type": "Unknown",
+   "org": "Independent Researcher",
+   "strengths": [],
+   "weaknesses": [
+    "No public paper, model card, or code; architecture cannot be verified",
+    "The submission reports test-data leakage"
+   ],
+   "paper_title": null,
+   "paper_url": null,
+   "is_documented": false
+  },
+  "generated_at": "2026-12-14",
+  "generated_by": "deterministic-template"
+ },
+ "tafsutfev": {
+  "name": "Tafsut-FEV",
+  "sources": {
+   "fev": "Tafsut-FEV"
+  },
+  "first_seen": "2026-12-14",
+  "status": "pending",
+  "card": null
+ },
+ "zip5mv01": {
+  "name": "zip_5m_v01",
+  "sources": {
+   "fev": "zip_5m_v01"
+  },
+  "first_seen": "2026-12-14",
   "status": "pending",
   "card": null
  }
